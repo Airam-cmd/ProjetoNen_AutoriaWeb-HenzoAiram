@@ -347,9 +347,9 @@ section.wrap {
 
 .detalhe-layout {
   display: grid;
-  grid-template-columns: 1fr 260px;
-  gap: 48px;
-  padding: 40px 0 64px;
+  grid-template-columns: 2fr 1fr;
+  gap: 28px;
+  align-items: start;
 }
 
 .detalhe-main h2 {
@@ -368,18 +368,18 @@ section.wrap {
   margin-bottom: 8px;
 }
 
-.detail-block {
+.detalhe-block {
   padding-top: 20px;
   margin-top: 22px;
   border-top: 1px solid var(--linha);
 }
 
 .side-note {
-  padding: 20px;
-  background-color: white;
   border: 1px solid var(--linha);
-  border-top: 4px solid var(--destaque);
-  align-self: start;
+  border-top: 3px solid var(--destaque);
+  background: #fff;
+  padding: 20px;
+  height: fit-content;
 }
 
 .side-symbol {

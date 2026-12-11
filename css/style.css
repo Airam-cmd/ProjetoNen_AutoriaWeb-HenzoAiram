@@ -4,6 +4,7 @@
   --texto-cinza: #666;
   --linha: #dcd5c6;
   --destaque: #7a2e24;
+  --pequeno: #7a2e24;
 
   --reforço: #319447;
   --emissão: #e6bf36;
@@ -91,7 +92,7 @@ h1, h2, h3 {
 }
 
 .pequeno {
-  color: var(--destaque);
+  color: var(--pequeno);
   font-size: 12px;
   font-weight: bold;
   text-transform: uppercase;
@@ -175,7 +176,7 @@ section.wrap {
 .saiba-mais {
   display: inline-block;
   margin-top: 12px;
-  color: var(--destaque);
+  color: var(--pequeno);
   font-size: 13px;
   font-weight: bold;
 }
